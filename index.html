@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HitPay Proxy</title>
+  <meta charset="utf-8">
+</head>
+<body>
+  <h1>HitPay Proxy Service</h1>
+  <p>Use /proxy?url=... to proxy requests</p>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js').then(reg => {
+        console.log('SW registered:', reg);
+      });
+    }
+  </script>
+</body>
+</html>
